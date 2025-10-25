@@ -1,0 +1,81 @@
+/* body{
+    min-height: 100vh;
+} */
+.container{
+    width: 80%;
+    padding: 0;
+    margin: 0;
+}
+body,.hcon,.image-slider{
+    display: flex;
+    align-items: center;
+    /* flex-direction: column; */
+    justify-content: center;
+    position: relative;
+}
+.head,.change{
+        display: flex;
+    align-items: center;
+}
+.head{
+    padding: 3%;
+    z-index: 1001;
+    color: white;
+    width: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+nav li{
+   list-style: none;
+   display: inline-block;
+   margin: 2px 4px;
+   padding: 3px 6px;
+   /* background: #000; */
+}
+.hero{
+    width: 50%;
+    object-fit: fill;
+}
+.text{
+    margin: auto;
+    text-align: start;
+    padding:0 10%;
+}
+.text p,.abt-text p{
+    color: hsl(0, 0%, 63%);
+}
+.btn{
+   gap: 20px;
+    align-items: center;
+    display: flex;
+}
+.btn .p,.abt-text .p{
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    color: black;
+}
+.change{
+    width: 80px;
+    gap: 50%;
+    padding: 10px;
+    background: #000;
+    margin-bottom: -25px;
+}
+/*    the grid styling    */
+.about{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 100%;
+}
+.about img{
+    width: 100%;
+    object-fit: fill;
+}
+.abt-text{
+    padding: 3% 10%;
+    font-size: 14px;
+}
+.abt-text .p{
+    letter-spacing: 5px;
+}
